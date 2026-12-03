@@ -1,0 +1,47 @@
+/* Obsidian — HKI exam: only notes with cssclasses: [hki-exam].
+   The option tables sit outside the answer/marking callouts. */
+.hki-exam table:not(.callout table) {
+  width: 100% !important;
+  max-width: 100% !important;
+  table-layout: fixed !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+  margin: 0.35em 0 0.95em !important;
+  --table-border-width: 0px;
+  --table-column-max-width: none;
+  --table-header-background: transparent;
+  --table-row-alt-background: transparent;
+}
+.hki-exam :is(.el-table, .table-wrapper, .cm-table-widget):not(.callout *) {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+.hki-exam table:not(.callout table) :is(thead, tbody, tr, th, td) {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+.hki-exam table:not(.callout table) :is(th, td) {
+  text-align: left !important;
+  vertical-align: middle !important;
+  font-weight: normal !important;
+  color: var(--text-normal) !important;
+  padding: 0.55em 0.45em 0.55em 0 !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+.hki-exam table:not(.callout table) :is(th, td) strong {
+  font-weight: 700 !important;
+}
+.hki-exam table:not(.callout table) :is(th, td) .table-cell-wrapper {
+  max-width: none !important;
+  min-width: 0 !important;
+}
+/* Explicit equal columns, independent of the length of individual answers. */
+.hki-exam table:not(.callout table):has(> thead > tr > th:nth-child(4):last-child) :is(th, td) {
+  width: 25% !important;
+}
+.hki-exam table:not(.callout table):has(> thead > tr > th:nth-child(2):last-child) :is(th, td) {
+  width: 50% !important;
+}

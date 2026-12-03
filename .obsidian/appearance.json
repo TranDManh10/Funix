@@ -1,5 +1,8 @@
 {
   "cssTheme": "",
   "theme": "moonstone",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "hki-exam"
+  ]
 }

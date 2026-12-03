@@ -1140,5 +1140,4 @@ $$
 
 1. *Toán 11 – Tập một, Kết nối tri thức với cuộc sống*, NXB Giáo dục Việt Nam, Chương V, Bài 15–17.
 2. Phan Nhật Linh, *Chuyên đề Giới hạn và hàm số liên tục – Toán 11, chương trình mới* (tài liệu PDF trong Project).
-3. *Bộ 400 bài tập Giới hạn và Hàm số liên tục – Toán 11*, `Baitap_Gioihan.md` (tài liệu bài tập đi kèm).
-
+3. *Bộ 400 bài tập Giới hạn và Hàm số liên tục – Toán 11*.
