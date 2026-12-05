@@ -308,3 +308,36 @@ d) $\int_0^2|f(x)|\,dx=\int_0^2f(x)\,dx$.
 **TLN4.** Cho $F'(t)=3t^2-2t$ và $F(0)=5$. Tính $F(2)$.
 
 ---
+```tikz
+\usepackage{tikz}
+\begin{document}
+
+\pgfdeclarelayer{paper}
+\pgfsetlayers{paper,main}
+
+\begin{tikzpicture}[
+    line cap=round,
+    line join=round,
+    >=stealth,
+    font=\large,
+    text=black,
+    line width=.85pt
+]
+
+\definecolor{mainblue}{RGB}{35,79,156}
+\definecolor{auxred}{RGB}{177,58,58}
+\definecolor{guidegray}{RGB}{145,158,175}
+\definecolor{soil}{RGB}{196,169,119}
+
+% Nội dung hình vẽ
+
+\begin{pgfonlayer}{paper}
+    \fill[white]
+        (current bounding box.south west)
+        rectangle
+        (current bounding box.north east);
+\end{pgfonlayer}
+
+\end{tikzpicture}
+\end{document}
+```
